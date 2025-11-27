@@ -1,0 +1,36 @@
+/* Categories Styles */
+
+.category-card {
+    transition: transform var(--transition-fast);
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-accent);
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+    color: var(--color-text-muted);
+}
+
+.progress-bar {
+    height: 6px;
+    background-color: var(--color-bg-subtle);
+    border-radius: var(--radius-full);
+    margin-top: var(--space-lg);
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--color-success);
+    border-radius: var(--radius-full);
+}
+
+.mt-sm {
+    margin-top: var(--space-sm);
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Password | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/login.css">
+    <link rel="stylesheet" href="/css/reset.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="auth-container" id="main-content">
+        <div class="auth-card card">
+            <div class="auth-header text-center">
+                <a href="index.html" class="logo">STOCK<span class="text-accent">X</span></a>
+                <h1>Reset Password</h1>
+                <p class="text-muted">Enter your email to receive reset instructions.</p>
+            </div>
+
+            <form id="resetForm" class="auth-form">
+                <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" class="form-input" placeholder="name@company.com" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Send Instructions</button>
+            </form>
+
+            <div class="auth-footer text-center">
+                <p class="text-sm text-muted">
+                    Remember your password? <a href="login.html" class="text-accent font-bold">Sign in</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/reset.js"></script>
+</body>
+
+</html>

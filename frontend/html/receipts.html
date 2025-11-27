@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receipts | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/receipts.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>Receipts</h1>
+                    <p class="text-muted">Incoming stock from vendors.</p>
+                </div>
+                <button onclick="window.location.href='receipt-form.html'" class="btn btn-primary">+ New
+                    Receipt</button>
+            </header>
+
+            <div class="card">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Vendor</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Total Items</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-mono font-bold text-accent">REC-001</td>
+                                <td>Acme Steel Co.</td>
+                                <td>Oct 25, 2023</td>
+                                <td><span class="badge badge-success">Done</span></td>
+                                <td>500 kg</td>
+                                <td><button class="btn btn-secondary"
+                                        style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">View</button></td>
+                            </tr>
+                            <tr>
+                                <td class="font-mono font-bold text-accent">REC-002</td>
+                                <td>Global Fasteners</td>
+                                <td>Oct 28, 2023</td>
+                                <td><span class="badge badge-warning">Draft</span></td>
+                                <td>2000 pcs</td>
+                                <td><button class="btn btn-secondary"
+                                        style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Edit</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/receipts.js"></script>
+</body>
+
+</html>

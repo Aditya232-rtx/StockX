@@ -1,0 +1,10 @@
+/* OTP Page Specific Styles */
+
+.auth-card {
+    border-top-color: var(--color-info);
+}
+
+#otp {
+    border-color: var(--color-accent);
+    background-color: var(--color-bg-subtle);
+}

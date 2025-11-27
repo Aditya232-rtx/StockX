@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warehouses | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/warehouses.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>Warehouses</h1>
+                    <p class="text-muted">Manage your physical locations.</p>
+                </div>
+                <button onclick="window.location.href= 'warehouse-form.html'" class="btn btn-primary">+ New
+                    Warehouse</button>
+            </header>
+
+            <div class="grid gap-lg" style="grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));">
+
+                <div class="card warehouse-card">
+                    <div class="flex justify-between items-start mb-md">
+                        <div>
+                            <h3>Main Warehouse</h3>
+                            <p class="text-sm text-muted">123 Industrial Ave, NY</p>
+                        </div>
+                        <span class="badge badge-success">Active</span>
+                    </div>
+                    <div class="grid gap-sm" style="grid-template-columns: 1fr 1fr; margin-bottom: var(--space-md);">
+                        <div class="stat-box">
+                            <div class="text-xs text-muted">Stock Value</div>
+                            <div class="font-bold">$1.2M</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="text-xs text-muted">Occupancy</div>
+                            <div class="font-bold">85%</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-sm">
+                        <button class="btn btn-secondary btn-block">Edit</button>
+                        <button class="btn btn-secondary btn-block">View Stock</button>
+                    </div>
+                </div>
+
+                <div class="card warehouse-card">
+                    <div class="flex justify-between items-start mb-md">
+                        <div>
+                            <h3>Distribution Center B</h3>
+                            <p class="text-sm text-muted">456 Logistics Blvd, NJ</p>
+                        </div>
+                        <span class="badge badge-success">Active</span>
+                    </div>
+                    <div class="grid gap-sm" style="grid-template-columns: 1fr 1fr; margin-bottom: var(--space-md);">
+                        <div class="stat-box">
+                            <div class="text-xs text-muted">Stock Value</div>
+                            <div class="font-bold">$450k</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="text-xs text-muted">Occupancy</div>
+                            <div class="font-bold">40%</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-sm">
+                        <button class="btn btn-secondary btn-block">Edit</button>
+                        <button class="btn btn-secondary btn-block">View Stock</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/warehouses.js"></script>
+</body>
+
+</html>

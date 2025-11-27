@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Email | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/login.css">
+    <link rel="stylesheet" href="/css/otp.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="auth-container" id="main-content">
+        <div class="auth-card card">
+            <div class="auth-header text-center">
+                <a href="index.html" class="logo">STOCK<span class="text-accent">X</span></a>
+                <h1>Verify Email</h1>
+                <p class="text-muted">Enter the code sent to <span id="userEmail" class="font-bold">your email</span>.
+                </p>
+            </div>
+
+            <form id="otpForm" class="auth-form">
+                <div class="form-group">
+                    <label for="otp" class="form-label text-center">One-Time Password</label>
+                    <input type="text" id="otp" class="form-input text-center font-mono" placeholder="000000"
+                        maxlength="6" style="font-size: 1.5rem; letter-spacing: 0.5em;" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Verify</button>
+            </form>
+
+            <div class="auth-footer text-center">
+                <p class="text-sm text-muted">
+                    Didn't receive code? <button type="button" class="btn-link text-accent font-bold"
+                        style="background:none; border:none; padding:0;">Resend</button>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/otp.js"></script>
+</body>
+
+</html>

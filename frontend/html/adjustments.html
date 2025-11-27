@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adjustments | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/adjustments.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>Inventory Adjustments</h1>
+                    <p class="text-muted">Correct stock discrepancies.</p>
+                </div>
+                <button onclick="window.location.href='adjustment-form.html'" class="btn btn-primary">+ New
+                    Adjustment</button>
+            </header>
+
+            <div class="card">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Reason</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-mono font-bold text-accent">ADJ-004</td>
+                                <td>Damaged Goods</td>
+                                <td>Oct 27, 2023</td>
+                                <td><span class="badge badge-success">Done</span></td>
+                                <td><button class="btn btn-secondary"
+                                        style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/adjustments.js"></script>
+</body>
+
+</html>

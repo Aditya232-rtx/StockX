@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Receipt | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/receipt-form.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>New Receipt</h1>
+                    <p class="text-muted">Receive goods from vendor.</p>
+                </div>
+                <div class="flex gap-md">
+                    <a href="receipts.html" class="btn btn-secondary">Cancel</a>
+                    <button class="btn btn-primary">Validate Receipt</button>
+                </div>
+            </header>
+
+            <div class="grid gap-lg" style="grid-template-columns: 2fr 1fr;">
+
+                <div class="card">
+                    <h3 style="margin-bottom: var(--space-md);">Receipt Details</h3>
+                    <div class="grid gap-md" style="grid-template-columns: 1fr 1fr;">
+                        <div class="form-group">
+                            <label class="form-label">Vendor</label>
+                            <select class="form-input">
+                                <option>Acme Steel Co.</option>
+                                <option>Global Fasteners</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Scheduled Date</label>
+                            <input type="date" class="form-input">
+                        </div>
+                    </div>
+
+                    <h4 style="margin-top: var(--space-lg); margin-bottom: var(--space-sm);">Products</h4>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th style="width: 100px;">Qty</th>
+                                    <th style="width: 50px;"></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <select class="form-input" style="border: none; background: transparent;">
+                                            <option>Steel Rod 10mm</option>
+                                        </select>
+                                    </td>
+                                    <td><input type="number" class="form-input" value="50"></td>
+                                    <td><button class="text-danger btn-icon">×</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <button class="btn btn-secondary btn-block" style="margin-top: var(--space-sm);">+ Add
+                            Line</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: var(--space-md);">Status</h3>
+                    <div class="form-group">
+                        <label class="form-label">Current Status</label>
+                        <div class="badge badge-warning" style="font-size: 1rem; padding: 0.5rem 1rem;">Draft</div>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/receipt-form.js"></script>
+</body>
+
+</html>

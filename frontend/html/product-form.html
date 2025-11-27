@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Form | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/product-form.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1 id="pageTitle">New Product</h1>
+                    <p class="text-muted">Add a new item to your inventory.</p>
+                </div>
+                <div class="flex gap-md">
+                    <a href="products.html" class="btn btn-secondary">Cancel</a>
+                    <button type="submit" form="productForm" class="btn btn-primary">Save Product</button>
+                </div>
+            </header>
+
+            <div class="grid gap-lg" style="grid-template-columns: 2fr 1fr;">
+
+                <!-- Main Info -->
+                <div class="card">
+                    <h3 style="margin-bottom: var(--space-lg);">General Information</h3>
+
+                    <form id="productForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Product Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="e.g. Steel Rod 10mm" required>
+                        </div>
+
+                        <div class="grid gap-md" style="grid-template-columns: 1fr 1fr;">
+                            <div class="form-group">
+                                <label for="sku" class="form-label">SKU / Code</label>
+                                <input type="text" id="sku" class="form-input font-mono" placeholder="AUTO-GENERATED"
+                                    disabled>
+                                <p class="text-xs text-muted" style="margin-top: 0.25rem;">Leave empty to auto-generate.
+                                </p>
+                            </div>
+                            <div class="form-group">
+                                <label for="category" class="form-label">Category</label>
+                                <select id="category" class="form-input" required>
+                                    <option value="">Select Category</option>
+                                    <option value="Raw Material">Raw Material</option>
+                                    <option value="Finished Goods">Finished Goods</option>
+                                    <option value="Packaging">Packaging</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid gap-md" style="grid-template-columns: 1fr 1fr;">
+                            <div class="form-group">
+                                <label for="unit" class="form-label">Unit of Measure</label>
+                                <select id="unit" class="form-input" required>
+                                    <option value="pcs">Pieces (pcs)</option>
+                                    <option value="kg">Kilograms (kg)</option>
+                                    <option value="m">Meters (m)</option>
+                                    <option value="l">Liters (l)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="cost" class="form-label">Cost Price ($)</label>
+                                <input type="number" id="cost" class="form-input" placeholder="0.00" min="0"
+                                    step="0.01">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description" class="form-label">Description</label>
+                            <textarea id="description" class="form-input" rows="4"
+                                placeholder="Product details..."></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Sidebar Settings -->
+                <div class="flex flex-col gap-lg">
+
+                    <!-- Inventory Settings -->
+                    <div class="card">
+                        <h3 style="margin-bottom: var(--space-md);">Inventory</h3>
+
+                        <div class="form-group">
+                            <label for="initialStock" class="form-label">Initial Stock</label>
+                            <input type="number" id="initialStock" class="form-input" value="0" min="0">
+                            <p class="text-xs text-muted" style="margin-top: 0.25rem;">Only for new products.</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="minStock" class="form-label">Low Stock Alert Level</label>
+                            <input type="number" id="minStock" class="form-input" value="10" min="0">
+                        </div>
+                    </div>
+
+                    <!-- Image Upload (Mock) -->
+                    <div class="card">
+                        <h3 style="margin-bottom: var(--space-md);">Product Image</h3>
+                        <div
+                            style="border: 2px dashed var(--color-border); padding: var(--space-lg); text-align: center; border-radius: var(--radius-md); color: var(--color-text-muted);">
+                            <p>Drag & drop image here</p>
+                            <p class="text-xs">or click to upload</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/product-form.js"></script>
+</body>
+
+</html>

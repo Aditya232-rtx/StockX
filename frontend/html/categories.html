@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/categories.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>Categories</h1>
+                    <p class="text-muted">Organize your products.</p>
+                </div>
+                <div class="flex gap-md">
+                    <a href="products.html" class="btn btn-secondary">Back to Products</a>
+                    <button class="btn btn-primary" onclick="openModal('new')">+ New Category</button>
+                </div>
+            </header>
+
+            <div class="grid gap-lg" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+
+                <!-- Category Cards (Mock) -->
+                <div class="card category-card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3>Raw Material</h3>
+                            <p class="text-sm text-muted">45 Products</p>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 80%;"></div>
+                    </div>
+                    <div class="text-xs text-muted mt-sm">80% Stock Capacity</div>
+                </div>
+
+                <div class="card category-card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3>Finished Goods</h3>
+                            <p class="text-sm text-muted">120 Products</p>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 45%; background-color: var(--color-warning);"></div>
+                    </div>
+                    <div class="text-xs text-muted mt-sm">45% Stock Capacity</div>
+                </div>
+
+                <div class="card category-card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3>Packaging</h3>
+                            <p class="text-sm text-muted">30 Products</p>
+                        </div>
+                        <button class="btn-icon">⋮</button>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 60%; background-color: var(--color-info);"></div>
+                    </div>
+                    <div class="text-xs text-muted mt-sm">60% Stock Capacity</div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/categories.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/products.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <!-- Header -->
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>Products</h1>
+                    <p class="text-muted">Manage your inventory catalog.</p>
+                </div>
+                <div class="flex items-center gap-md">
+                    <a href="categories.html" class="btn btn-secondary">Categories</a>
+                    <a href="product-form.html" class="btn btn-primary">+ New Product</a>
+                </div>
+            </header>
+
+            <!-- Filters -->
+            <div class="card" style="margin-bottom: var(--space-lg);">
+                <div class="flex gap-md items-end">
+                    <div class="form-group" style="margin-bottom: 0; flex: 1;">
+                        <label class="form-label">Search</label>
+                        <input type="text" id="searchInput" class="form-input" placeholder="Search by Name or SKU...">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0; width: 200px;">
+                        <label class="form-label">Category</label>
+                        <select id="categoryFilter" class="form-input">
+                            <option value="">All Categories</option>
+                            <option value="Raw Material">Raw Material</option>
+                            <option value="Finished Goods">Finished Goods</option>
+                            <option value="Packaging">Packaging</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0; width: 200px;">
+                        <label class="form-label">Status</label>
+                        <select id="statusFilter" class="form-input">
+                            <option value="">All Statuses</option>
+                            <option value="In Stock">In Stock</option>
+                            <option value="Low Stock">Low Stock</option>
+                            <option value="Out of Stock">Out of Stock</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Table -->
+            <div class="card">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product Name</th>
+                                <th>SKU</th>
+                                <th>Category</th>
+                                <th>Stock Level</th>
+                                <th>Unit</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-table-body">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination (Static for demo) -->
+                <div class="flex justify-between items-center"
+                    style="padding-top: var(--space-md); margin-top: var(--space-md); border-top: 1px solid var(--color-border);">
+                    <div class="text-sm text-muted">Showing 1-5 of 124 products</div>
+                    <div class="flex gap-sm">
+                        <button class="btn btn-secondary" style="padding: 0.5rem 1rem;" disabled>Previous</button>
+                        <button class="btn btn-secondary" style="padding: 0.5rem 1rem;">Next</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/products.js"></script>
+</body>
+
+</html>

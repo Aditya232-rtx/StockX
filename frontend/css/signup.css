@@ -1,0 +1,7 @@
+/* Signup Page Specific Styles */
+/* Most styles inherited from login.css for consistency */
+
+.auth-card {
+    border-top-color: var(--color-success);
+    /* Different accent for signup */
+}

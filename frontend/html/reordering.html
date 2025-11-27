@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reordering Rules | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/reordering.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>Reordering Rules</h1>
+                    <p class="text-muted">Automate your replenishment.</p>
+                </div>
+                <button class="btn btn-primary">+ New Rule</button>
+            </header>
+
+            <div class="card">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Location</th>
+                                <th>Min Quantity</th>
+                                <th>Max Quantity</th>
+                                <th>Trigger</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-bold">Steel Rod 10mm</td>
+                                <td>Main Warehouse</td>
+                                <td class="font-mono">50 kg</td>
+                                <td class="font-mono">500 kg</td>
+                                <td><span class="badge badge-warning">Auto</span></td>
+                                <td>
+                                    <button class="btn btn-secondary"
+                                        style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Safety Gloves (L)</td>
+                                <td>Store Room A</td>
+                                <td class="font-mono">10 pairs</td>
+                                <td class="font-mono">100 pairs</td>
+                                <td><span class="badge badge-neutral">Manual</span></td>
+                                <td>
+                                    <button class="btn btn-secondary"
+                                        style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Edit</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/reordering.js"></script>
+</body>
+
+</html>

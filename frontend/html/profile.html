@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | StockX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/profile.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="app-layout">
+        <div id="sidebar-container"></div>
+
+        <main class="main-content" id="main-content">
+
+            <header class="flex justify-between items-center" style="margin-bottom: var(--space-xl);">
+                <div>
+                    <h1>My Profile</h1>
+                    <p class="text-muted">Manage your account settings.</p>
+                </div>
+                <button class="btn btn-primary">Save Changes</button>
+            </header>
+
+            <div class="grid gap-lg" style="grid-template-columns: 1fr 2fr;">
+
+                <div class="card text-center">
+                    <div
+                        style="width: 100px; height: 100px; background: var(--color-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white; margin: 0 auto var(--space-md);">
+                        A
+                    </div>
+                    <h2 style="font-size: 1.25rem;">Alex Warehouse</h2>
+                    <p class="text-muted">Inventory Manager</p>
+                    <button class="btn btn-secondary btn-block" style="margin-top: var(--space-lg);">Change
+                        Avatar</button>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: var(--space-md);">Personal Information</h3>
+                    <form>
+                        <div class="grid gap-md" style="grid-template-columns: 1fr 1fr;">
+                            <div class="form-group">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-input" value="Alex">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-input" value="Warehouse">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-input" value="alex@stockx.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Role</label>
+                            <input type="text" class="form-input" value="Inventory Manager" disabled>
+                        </div>
+                    </form>
+
+                    <h3 style="margin-top: var(--space-xl); margin-bottom: var(--space-md);">Security</h3>
+                    <button class="btn btn-secondary">Change Password</button>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/profile.js"></script>
+</body>
+
+</html>
